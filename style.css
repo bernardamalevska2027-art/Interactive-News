@@ -1,0 +1,48 @@
+
+
+h1 {
+    color: rgb(16, 16, 13);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 3em;
+}
+
+
+
+#headline {
+    color: rgb(145, 124, 3);
+}
+
+#content { 
+    width: 50%;
+    background-color: rgb(243, 232, 218);
+    margin: auto; 
+    padding: 10px
+    
+ 
+}
+
+#byline { font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+ 
+
+#contributor {
+    font-style:italic;
+}
+
+.caption { font-size: 0.8em; 
+margin-top: 10px;
+}
+
+/*for phones */
+
+@media (orientation:portrait) {
+    #content { 
+        width: 100%;
+
+    }
+    body { 
+        font-size: 2em;
+    }
+
+}
+
+
