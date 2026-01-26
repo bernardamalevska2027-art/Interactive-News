@@ -1,4 +1,5 @@
 
+/* Font size, color and family were changed to make the headline stand out*/
 
 h1 {
     color: rgb(16, 16, 13);
@@ -6,12 +7,14 @@ h1 {
     font-size: 3em;
 }
 
+/* Timothée Chalamet's surname is gold to visually represent him winning the Golden Globe*/
 
 
 #headline {
     color: rgb(145, 124, 3);
 }
 
+/* The color width, margin and padding were adjusted to increase readability of page */ 
 #content { 
     width: 50%;
     background-color: rgb(243, 232, 218);
@@ -28,11 +31,13 @@ h1 {
     font-style:italic;
 }
 
+/* editing the class of caption to showcase that it is less significant than the main text */ 
+
 .caption { font-size: 0.8em; 
 margin-top: 10px;
 }
 
-/*for phones */
+/* Adjusting for phones */
 
 @media (orientation:portrait) {
     #content { 
